@@ -1,8 +1,8 @@
-# Ads Profit Checker
+# Shopee Ads Profit Checker
 
 **Udah rilis, versi 2.1.0.** [Pasang di Chrome](https://chromewebstore.google.com/detail/ppkpjlbdbamipajpcgadfhjiapbfmheg)
 
-[![Udah ngiklan di Shopee, kok malah boncos? Ads Profit Checker di halaman Iklan Shopee](og.png?v=210)](https://willysatch.github.io/ads-profit-checker/)
+[![Udah ngiklan di Shopee, kok malah boncos? Shopee Ads Profit Checker di halaman Iklan Shopee](og.png?v=210)](https://willysatch.github.io/ads-profit-checker/)
 
 Ekstensi Chrome yang nunjukin iklan Shopee mana yang untung dan mana yang rugi, langsung di halaman Iklan Shopee. Gratis dicoba 7 hari.
 
